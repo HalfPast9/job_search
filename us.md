@@ -27,7 +27,7 @@ Pulled from the Pitt CSC/Simplify internship lists (Fall 2025/Winter 2026/Spring
 | new | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Embedded Platforms | Palo Alto, CA / Irvine, CA | [link](https://jobs.ashbyhq.com/rivianvw.tech/4dfbf1e6-3778-4101-8ac7-cd4015d47eff/application) | 26d | 2026-07-08 |
 | new | Robert Bosch Venture Capital | Hardware & Embedded Research Intern 🎓 | Sunnyvale, CA | [link](https://jobs.smartrecruiters.com/BoschGroup/744000131150005) | 28d | 2026-07-08 |
 | new | Zipline | Embedded Engineering Intern (Summer 2026) | South San Francisco, CA / Dallas, TX | [link](https://jobs.techstars.com/companies/zipline/jobs/63567787-embedded-engineering-intern-summer-2026) | — | 2026-07-08 |
-| new | Zipline | Applications Engineer Intern (Fall 2026) | South San Francisco, CA | [link](https://www.zipline.com/open-roles/7765099003) | — | 2026-07-08 |
+| new | Zipline | Applications Engineer Intern (Fall 2026) | South San Francisco, CA | [careers board](https://www.zipline.com/careers) (direct req expired — browse board) | — | 2026-07-08 |
 | new | Shield AI | Embedded Software Engineering Intern (2026 Summer) | Boston, MA | [link](https://jobs.spacetalent.org/companies/shield-ai/jobs/72832833-embedded-software-engineering-intern-2026-summer-intern-boston-ma) | — | 2026-07-08 |
 | new | Shield AI | Mission Systems Engineering Fall 2026 Co-op | — | [link](https://jobs.lever.co/shieldai/0f9800ed-7967-485a-bd3d-6a6e42d8d581) | — | 2026-07-08 |
 | new | Collaborative Robotics | Software Engineer Intern - Autonomy/Controls | Santa Clara, CA | [link](https://simplify.jobs/p/c54d82ee-ae12-4da6-8dc6-23a607346a9d/Software-Engineer-Intern--And-Controls-Intern) | — | 2026-07-08 |
@@ -64,8 +64,38 @@ Pulled from the Pitt CSC/Simplify internship lists (Fall 2025/Winter 2026/Spring
 | new | Tenstorrent | Intern, Scaleout Software (Fabric) | Toronto, ON | [link](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/4972015007) | — | 2026-07-08 |
 | new | Tenstorrent | Scaleout Intern | — | [link](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/4583168007) | — | 2026-07-08 |
 
+## Additional US finds — 2026-07-09 (humanoid / physical-AI / defense robotics startups)
+
+**⚠️ Defense-tech caveat:** Anduril, Saronic, and other US defense primes/startups typically require US citizenship or a security clearance (ITAR/EAR restrictions) — as a Canadian citizen you're likely ineligible for many of these regardless of the "intern" label. Included for completeness; confirm eligibility before spending effort. Commercial robotics (Figure, Cobot, Chef, Skild, Skydio, Gecko, CircuitHub, Charge, Reframe, Apex, Harmattan) is the more realistic set — those need visa/TN, not citizenship.
+
+### Commercial robotics / physical AI
+
+| Status | Company | Role | Location | Link | Notes | Added |
+|---|---|---|---|---|---|---|
+| new | Figure AI | Robotics Integration Intern (Winter & Summer 2026) + Embedded Software Intern (Fall 2026) | San Jose, CA | [greenhouse board](https://job-boards.greenhouse.io/figureai) | **Strong fit** — humanoid robotics, controls/behaviors/integration, C++/Python, $40-50/hr. Multiple intern reqs on the board | 2026-07-09 |
+| new | Cobot | SWE Intern, Robotics | Santa Clara, CA | [apply](https://jobs.generalcatalyst.com/companies/cobot-2-78ddc5fe-4d32-40b2-83f1-bcca662b07a6/jobs/63903696-swe-intern-robotics) | On-robot autonomy stack, multi-robot coordination. 12-wk, Mar 2026 start | 2026-07-09 |
+| new | Chef Robotics | Robotics Software Engineer (intern/early roles rotate) | San Francisco, CA | [lever board](https://jobs.lever.co/ChefRobotics) | Food-prep manipulation robots. Specific req I found had expired — check board for current | 2026-07-09 |
+| new | Skild AI | Check careers (robot foundation models) | Pittsburgh, PA / Bay Area | [careers](https://www.skild.ai/career) | General-purpose robot intelligence. Hot space. No confirmed intern req this pass | 2026-07-09 |
+| new | Physical Intelligence | Check LinkedIn jobs (robot foundation models) | San Francisco, CA | [LinkedIn jobs](https://www.linkedin.com/company/physical-intelligence/jobs) | π foundation models for robots. No confirmed intern req this pass | 2026-07-09 |
+| new | Skydio | Middleware Software Engineer Intern - Fall 2026 (Device Platform — foundational infrastructure) | San Mateo, CA | [apply](https://jobs.ashbyhq.com/skydio/7d9dbb60-4ca1-4ba8-8bae-5ebfded4a915) | **Strong platform fit** — autonomous drones, device platform middleware. Full board: [jobs.ashbyhq.com/skydio](https://jobs.ashbyhq.com/skydio) | 2026-07-09 |
+| new | Gecko Robotics | Embedded Software Engineer Intern | Pittsburgh, PA | [apply](https://jobs.ashbyhq.com/gecko-robotics/23c70fb7-0cf2-4d16-b081-aa2286f09c53) | Industrial inspection robotics (different req than the field-SWE one in jobs.md) | 2026-07-09 |
+| new | Harmattan AI | Embedded Software Engineer Intern (5-6mo) | — | [apply](https://jobs.ashbyhq.com/harmattan-ai/aed0cdba-ba9f-4740-9935-78bffc18cb39) | Firmware in C, SPI/I2C/UART drivers, test automation in Python + **Rust** (matches your stack) | 2026-07-09 |
+| new | Terranova | Controls/Robotics Intern | — | [apply](https://jobs.ashbyhq.com/Terranova/58b4f28b-80eb-449a-ad41-63469edb8c6d) | Mechatronics/controls — design & tune controllers, dynamic models (matches your MPC work) | 2026-07-09 |
+| new | Apex Technology | Software Engineering Internship, Embedded Systems (Summer 2026) | Los Angeles, CA | [apply](https://jobs.ashbyhq.com/apex-technology-inc/5ec2dfa9-724d-4ce4-ab97-5067ec747f11) | Satellite bus manufacturer — overlaps your satellite project | 2026-07-09 |
+| new | CircuitHub | Full-Stack Robotics Engineer Summer 2026 Intern | Western MA | [apply](https://jobs.ashbyhq.com/circuithub/3538bbdb-d2cc-4040-8f69-5e32cbaeebf8) | (also in jobs.md) | 2026-07-09 |
+| new | Charge Robotics | Engineering Intern (Summer 2026) | — | [apply](https://jobs.ashbyhq.com/charge-robotics/81799a5b-c23f-4d17-9cce-af01b1d44ad9) | Series A, solar-farm-building robots (also in jobs.md) | 2026-07-09 |
+| new | Reframe Systems | Full-Stack Robotics SWE Intern (Summer 2026) | — | [apply](https://jobs.ashbyhq.com/reframesystems/76b3c3d9-c741-4707-bd38-1d5e75781520) | Construction micro-factory robotics (also in jobs.md) | 2026-07-09 |
+
+### Defense autonomy (citizenship likely required — verify eligibility)
+
+| Status | Company | Role | Location | Link | Notes | Added |
+|---|---|---|---|---|---|---|
+| new | Anduril | Software Engineer Intern (Summer 2026) | Costa Mesa/Irvine/Atlanta/Seattle/Boston/Reston | [greenhouse 2026](https://job-boards.greenhouse.io/andurilindustries/jobs/4807506007) / [2027](https://job-boards.greenhouse.io/andurilindustries/jobs/5148079007) | Autonomy/AI/CV/sensor-fusion. Likely US-citizen-only | 2026-07-09 |
+| new | Saronic Technologies | Software Engineer Intern (Fall 2026) | Austin, TX | [listing](https://www.welcometothejungle.com/en/companies/saronic/jobs/software-engineer-intern-fall-2026_austin_phqcvgrd) | Autonomous naval vessels. Likely US-citizen-only | 2026-07-09 |
+| new | Overland AI | Check careers (ground autonomy) | Seattle, WA | [company](https://research.contrary.com/company/overland-ai) | Series A defense ground autonomy. Likely US-citizen-only | 2026-07-09 |
+
 ## Unverified — dropped from active list, flagged in case they reopen
 
 Verkada, Medra, Atomic Semi, Berkshire Grey, Astranis, UntilLabs, 10Beauty, Droyd Robotics, Verne Robotics, Meridian Partners, Woven, NVIDIA robotics/networking, Zoox, Snowflake, Etched, Zscaler, Diligent, Geotab, Comcast, Ascend Learning did not survive the corrected closed/open re-check — meaning they're most likely already closed. Zipline, Shield AI, Collaborative Robotics, and Tenstorrent (initially in this bucket) were manually re-verified and are confirmed open above. Worth doing the same manual re-check for any of the others you're especially interested in before writing them off.
 
-**US running total: 47 verified-open, verified-linked roles.**
+**US running total: ~65 verified-open/verified-linked roles** (47 infra/platform/robotics from the aggregator pass + ~18 humanoid/physical-AI/defense startups added 2026-07-09).

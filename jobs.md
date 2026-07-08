@@ -3,13 +3,15 @@
 Tracking internship/co-op leads: robotics, infra, platform. Canada + US.
 
 **The bank is now split across files — this one holds the original first-pass leads plus the index:**
-- [ottawa.md](ottawa.md) — ~59 roles, Ottawa-specific (robotics/defense, telecom/embedded enterprise, SaaS/platform)
-- [canada-wide.md](canada-wide.md) — ~24 roles, rest of Canada (Toronto, Waterloo, Vancouver, Calgary, Montreal, remote)
-- [us.md](us.md) — ~47 verified-open roles, US (robotics + infra/platform)
-- [contacts.md](contacts.md) — people to reach out to at the smaller/startup companies
+- [ottawa.md](ottawa.md) — ~90 roles, Ottawa-specific (robotics/defense, telecom/embedded enterprise, SaaS/platform)
+- [canada-wide.md](canada-wide.md) — ~45 roles, rest of Canada (Toronto, Waterloo, Vancouver, Calgary, Montreal, remote)
+- [us.md](us.md) — ~50 verified-open roles, US (robotics + infra/platform)
+- [contacts.md](contacts.md) — ~25 people to reach out to at the smaller/startup companies (+ company emails)
 - [search-log.md](search-log.md) — every query run, methodology, and gaps for the next pass
 
-**Grand total across all files: ~145 role rows** (some rows bundle multiple near-identical reqs, so actual req count is higher).
+**Grand total across all files: ~185 role rows** (some rows bundle multiple near-identical reqs, so actual req count is higher).
+
+**Highest-fit startups so far** (given your ROS2/MPC/embedded + gNMI/telemetry profile): Waabi (Toronto, autonomous trucking), Gastronomous (Oakville, kitchen robotics), Clearpath (Kitchener), Rheinmetall Provectus & InDro & FourD & Q-Block (Ottawa), terminal (Toronto, telematics platform), Ericsson Open-RAN automation co-ops (Ottawa), Kepler (Toronto, satellites — matches your PTT project), Shield AI / Zipline / Collaborative Robotics / PlusAI (US).
 
 **Status legend:** `new` → `applied` → `interviewing` → `offer` / `rejected` / `ghosted`
 

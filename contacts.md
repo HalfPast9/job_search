@@ -43,6 +43,58 @@ General inquiries: `careers@provectus-robotics.com` (confirmed public contact fr
 |---|---|---|---|---|---|
 | not contacted | Lianne Bradley | Director of QSR Sales at Solink | [linkedin](https://ca.linkedin.com/in/liannebradley) | Sales not eng, but small company — could still redirect you internally | 2026-07-08 |
 
-## Still needed (no solid hits this pass)
+## Waabi (Toronto — autonomous trucking)
 
-MMIST, Aurrigo, Assent, CIRA, Martello, Noibu, BlackBerry QNX, Fidus Systems — LinkedIn dorks came back with generic recruiter noise instead of confirmed people. Worth a second pass with different phrasing, or just searching each company's LinkedIn page directly and browsing the "People" tab.
+| Status | Name | Role (as shown on LinkedIn) | Link | Notes | Added |
+|---|---|---|---|---|---|
+| not contacted | Frits Bigham | Talent Acquisition at Waabi | [linkedin](https://www.linkedin.com/in/fritsbigham/) | Best direct target for the intern application | 2026-07-09 |
+| not contacted | Saloni Mulani | Waabi (talent acquisition, per profile) | [linkedin](https://www.linkedin.com/in/salonimulani/) | Verify title | 2026-07-09 |
+
+## Sanctuary AI (Vancouver — humanoid robotics)
+
+| Status | Name | Role (as shown on LinkedIn) | Link | Notes | Added |
+|---|---|---|---|---|---|
+| not contacted | Akash Jalhan | Sanctuary AI (technical sourcer/recruiting, ex-Shopify exec recruiting) | [linkedin](https://www.linkedin.com/in/akashjalhan/) | Vancouver-based, engineering-focused sourcer — good target | 2026-07-09 |
+| not contacted | Rob Procopiou | Talent Acquisition Specialist at Sanctuary | [linkedin](https://uk.linkedin.com/in/rob-procopiou-15357848) | UK-based, may cover global reqs | 2026-07-09 |
+
+## Kepler Communications (Toronto — satellite comms)
+
+| Status | Name | Role (as shown on LinkedIn) | Link | Notes | Added |
+|---|---|---|---|---|---|
+| not contacted | Dylan Whyte | Senior Talent Attraction Analyst at Kepler | [linkedin](https://ca.linkedin.com/in/dwhyte) | Canada-based — best target for the Toronto embedded intern role | 2026-07-09 |
+| not contacted | Susan Hendrix | Kepler Communications (recruiting/network hiring, per profile) | [linkedin](https://www.linkedin.com/in/susanhendrix/) | Posts about their open embedded/hardware reqs | 2026-07-09 |
+
+## Ross Video (Ottawa — broadcast tech)
+
+| Status | Name | Role (as shown on LinkedIn) | Link | Notes | Added |
+|---|---|---|---|---|---|
+| not contacted | Meagan O'Leary | Talent Acquisition Coordinator - Ross Video | [linkedin](https://www.linkedin.com/in/meaganloleary/) | Ottawa-based, likely handles co-op intake | 2026-07-09 |
+| not contacted | Katherine Larkin | HR Recruiter - Ross Video | [linkedin](https://www.linkedin.com/in/katherine-larkin-b11b01/) | Ottawa-based | 2026-07-09 |
+| not contacted | Tim Beland | Ross Video (Senior Talent Acquisition Partner, per profile) | [linkedin](https://www.linkedin.com/in/tim-beland/) | 17+ yrs recruiting background | 2026-07-09 |
+
+## FourD Robotics (Ottawa — autonomous UGV, cold outreach)
+
+Company email: `info@fourdrobotics.com` · phone +1 613-739-2687. No individual contacts pulled yet — check their LinkedIn "People" tab for eng leads before cold-emailing.
+
+## Gastronomous Technologies (Oakville — kitchen robotics startup)
+
+| Status | Name | Role | Link | Notes | Added |
+|---|---|---|---|---|---|
+| not contacted | Kevork Sevadjian | CEO & Co-Founder | [linkedin](https://ca.linkedin.com/in/kevork-sevadjian-0ab5477) | Best target for a tiny startup — email domain is `@gastronomous.ca`, so likely `kevork@gastronomous.ca` (unconfirmed, verify) | 2026-07-09 |
+| not contacted | Kristian Tazbazian | Co-Founder & COO | [linkedin](https://www.linkedin.com/in/kristian-tazbazian/) | | 2026-07-09 |
+
+## Q-Block Computing (Ottawa — quantum hardware startup)
+
+| Status | Name | Role | Link | Notes | Added |
+|---|---|---|---|---|---|
+| not contacted | Kyung Choi | Co-founder | [linkedin](https://ca.linkedin.com/in/qbc-kyungchoi) | Direct founder — right target for the embedded intern req | 2026-07-09 |
+
+## MMIST (Ottawa — aerial delivery systems)
+
+| Status | Name | Role | Link | Notes | Added |
+|---|---|---|---|---|---|
+| not contacted | Scott Parker | MMIST (TA/manager per profile) | [linkedin](https://ca.linkedin.com/in/sparkertamanager) | Verify title before messaging | 2026-07-09 |
+
+## Still needed (no solid hits yet)
+
+MMIST, Aurrigo, Assent, CIRA, Martello, Noibu, BlackBerry QNX, Fidus Systems, Gastronomous, terminal, Q-Block, Cyberworks — LinkedIn dorks came back with generic recruiter noise. Worth searching each company's LinkedIn page directly and browsing the "People" tab. For the tiny startups (Gastronomous, terminal, Q-Block, Cyberworks, FourD) the founder or a named engineer is the right target, not a recruiter.

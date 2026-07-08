@@ -2,6 +2,35 @@
 
 Record of search queries run, so future passes extend coverage instead of repeating it.
 
+## 2026-07-09 — continued expansion (contacts, Ottawa startups, Waterloo/Toronto/Montreal/Vancouver)
+
+New source found and mined: **[hanzili/canada_sde_intern_position](https://github.com/hanzili/canada_sde_intern_position)** — markdown-table GitHub list, daily-updated, has pay ranges + 🔥/💤 quality tags + direct apply links. Highest-yield source alongside negarprh's list. Also has sister lists: [junior/new-grad](https://github.com/hanzili/canada_sde_junior_new_grad_position) and a finance one — **not yet mined, do these next for new-grad/full-time roles.**
+
+New companies added this session: Waabi, Amazon Robotics, Rockwell (Robotics Research Physical AI), Clearpath/OTTO (via Jobvite→Rockwell Workday), Ross Video (Ottawa co-op), FourD Robotics (Ottawa, cold outreach + email), Fidus (Workable board), Gastronomous Technologies (Oakville kitchen-robotics startup), terminal (Toronto telematics API platform), Q-Block Computing (Ottawa quantum-HW startup), LUCID Vision, Apera AI, Coveo, Huawei Canada (AI infra), Ericsson (Open-RAN automation co-ops), Trend Micro, Collins Aerospace, Cyberworks Robotics, SAP, Autodesk, Motorola Solutions, AMD, Analog Devices, Teledyne FLIR, Sandvik, GM. Contacts added for Waabi/Sanctuary/Kepler/Ross Video.
+
+All 6 sampled startup apply-links (Gastronomous x2, Q-Block, terminal, Apera, Tempo) returned HTTP 200 — verified live.
+
+## 2026-07-09 (later) — browser-mined the JS-heavy aggregator boards via their hidden API
+
+All three boards are **Getro**-powered and expose the same JSON API — no need to click pagination. Method (reusable):
+1. Open board, run `window.__NEXT_DATA__.props.pageProps.network.id` in the JS console to get the network ID.
+2. `POST https://api.getro.com/api/v2/collections/{networkId}/search/jobs` with headers `Content-Type: application/json` + **`Accept: application/json`** (the Accept header is required — without it you get HTTP 406), body `{"hitsPerPage":20,"page":N,"query":"<term>"}`. Caps at 20/page; loop pages. `results.count` = total; `results.jobs` = array.
+3. Filter client-side by title regex + seniority for early-career.
+
+Boards mined:
+- **Invest Ottawa** (network 1546) — 281 jobs. Pulled all; surfaced ~13 net-new Ottawa startups (Twin Paradox Labs FPGA/embedded, Pleora, BluWave-ai, RedLore, Raven Connected, Zighra, Giatec, etc.) + 1 real junior role (NotaryPro). → [ottawa.md](ottawa.md)
+- **MaRS Discovery District** (network 383) — 2,807 jobs. Surfaced Toronto/Montreal robotics cluster (Vention, Gatik, Haply, Xanadu, Forcen, Voltera, Mosaic, Promise Robotics, Open Ocean, Able, Pulsemedica, Cognichip) + new Kepler Systems Eng intern. → [canada-wide.md](canada-wide.md)
+- **Communitech "Work In Tech"** (network 628) — 5,464 jobs. New confirmed co-ops (OTTO/Clearpath UX-Robotics R26-4218, OTTO Test Eng R26-4483, Baanto Jr. Embedded Firmware, iGuide, Audesse) + KW robotics cos (Torc, Virtek, Myant, Algolux, Mycionics, Christie). → [canada-wide.md](canada-wide.md)
+
+All 5 sampled new confirmed-role links returned HTTP 200. **The Getro API method works for ANY Getro board** — many other accelerators (Techstars, a16z portfolio, YC-adjacent, GC/General Catalyst) use it too; reuse for future discovery.
+
+### Gaps / ideas for the NEXT session
+- Mine hanzili's **junior/new-grad** and **finance** sister lists, and negarprh's **2027** list, for full-time/new-grad roles (you graduate Apr 2027 — new-grad postings will start landing).
+- US robotics startups not yet chased: YC robotics batch (workatastartup.com), Figure, Physical Intelligence, Skild AI, Bright Machines, Dexterity, Cobot, Chef Robotics — check which sponsor/offer TN.
+- Contacts still missing for: MMIST, Aurrigo, QNX, Gastronomous, terminal, Q-Block, Cyberworks (go to each company's LinkedIn "People" tab; for tiny ones target the founder).
+- Re-pull both GitHub lists every ~2 weeks — they're sorted by post date, so new roles appear at the top.
+- Consider Communitech (Waterloo) and MaRS (Toronto) job boards + Invest Ottawa board (techjobfinder.investottawa.ca) — JS-heavy, need browser/Chrome tools rather than curl to paginate fully.
+
 ## 2026-07-08 — initial sweep (robotics + infra/platform, intern/co-op, Canada+US)
 
 Queries run (Google-operator style via web search):
